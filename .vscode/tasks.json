@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start ArogyaAI",
+      "type": "shell",
+      "command": "bash start_mac_linux.sh",
+      "windows": { "command": "cmd /c .\\start_windows.bat" },
+      "options": { "cwd": "${workspaceFolder}", "env": { "NO_PAUSE": "1" } },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Member 1: BMI",
+      "type": "shell",
+      "command": ".venv/bin/python ml/member1_bmi.py",
+      "windows": { "command": ".venv\\Scripts\\python ml\\member1_bmi.py" },
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

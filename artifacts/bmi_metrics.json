@@ -1,0 +1,41 @@
+{
+  "selected_model": "Gradient boosting",
+  "validation_comparison": [
+    {
+      "model": "Baseline (always the average)",
+      "mae": 4.763,
+      "rmse": 6.636,
+      "r2": -0.0
+    },
+    {
+      "model": "Ridge regression",
+      "mae": 4.409,
+      "rmse": 6.255,
+      "r2": 0.112
+    },
+    {
+      "model": "Gradient boosting",
+      "mae": 4.301,
+      "rmse": 6.14,
+      "r2": 0.144
+    }
+  ],
+  "all_questions": {
+    "mae": 4.243,
+    "rmse": 6.075,
+    "r2": 0.162
+  },
+  "test": {
+    "mae": 4.268,
+    "rmse": 6.036,
+    "r2": 0.151
+  },
+  "test_baseline": {
+    "mae": 4.723,
+    "rmse": 6.552,
+    "r2": -0.0
+  },
+  "range_coverage_percent": 80.0,
+  "error_low": -6.15,
+  "error_high": 6.98
+}

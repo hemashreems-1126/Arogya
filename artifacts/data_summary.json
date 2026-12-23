@@ -1,0 +1,400 @@
+{
+  "rows": 253680,
+  "features": 21,
+  "missing_values": 0,
+  "duplicate_rows": 24206,
+  "with_diabetes": 35346,
+  "without_diabetes": 218334,
+  "diabetes_percent": 13.93,
+  "bmi": {
+    "mean": 28.38,
+    "median": 27.0,
+    "min": 12,
+    "max": 98
+  },
+  "split": {
+    "train": 152125,
+    "validation": 50815,
+    "test": 50740
+  },
+  "diabetes_by_age": [
+    {
+      "value": 1,
+      "diabetes_percent": 1.4,
+      "people": 5700
+    },
+    {
+      "value": 2,
+      "diabetes_percent": 1.8,
+      "people": 7598
+    },
+    {
+      "value": 3,
+      "diabetes_percent": 2.8,
+      "people": 11123
+    },
+    {
+      "value": 4,
+      "diabetes_percent": 4.5,
+      "people": 13823
+    },
+    {
+      "value": 5,
+      "diabetes_percent": 6.5,
+      "people": 16157
+    },
+    {
+      "value": 6,
+      "diabetes_percent": 8.8,
+      "people": 19819
+    },
+    {
+      "value": 7,
+      "diabetes_percent": 11.7,
+      "people": 26314
+    },
+    {
+      "value": 8,
+      "diabetes_percent": 13.8,
+      "people": 30832
+    },
+    {
+      "value": 9,
+      "diabetes_percent": 17.2,
+      "people": 33244
+    },
+    {
+      "value": 10,
+      "diabetes_percent": 20.4,
+      "people": 32194
+    },
+    {
+      "value": 11,
+      "diabetes_percent": 21.8,
+      "people": 23533
+    },
+    {
+      "value": 12,
+      "diabetes_percent": 21.3,
+      "people": 15980
+    },
+    {
+      "value": 13,
+      "diabetes_percent": 18.5,
+      "people": 17363
+    }
+  ],
+  "diabetes_by_general_health": [
+    {
+      "value": 1,
+      "diabetes_percent": 2.5,
+      "people": 45299
+    },
+    {
+      "value": 2,
+      "diabetes_percent": 7.2,
+      "people": 89084
+    },
+    {
+      "value": 3,
+      "diabetes_percent": 17.8,
+      "people": 75646
+    },
+    {
+      "value": 4,
+      "diabetes_percent": 31.0,
+      "people": 31570
+    },
+    {
+      "value": 5,
+      "diabetes_percent": 37.9,
+      "people": 12081
+    }
+  ],
+  "diabetes_by_income": [
+    {
+      "value": 1,
+      "diabetes_percent": 24.3,
+      "people": 9811
+    },
+    {
+      "value": 2,
+      "diabetes_percent": 26.2,
+      "people": 11783
+    },
+    {
+      "value": 3,
+      "diabetes_percent": 22.3,
+      "people": 15994
+    },
+    {
+      "value": 4,
+      "diabetes_percent": 20.1,
+      "people": 20135
+    },
+    {
+      "value": 5,
+      "diabetes_percent": 17.4,
+      "people": 25883
+    },
+    {
+      "value": 6,
+      "diabetes_percent": 14.5,
+      "people": 36470
+    },
+    {
+      "value": 7,
+      "diabetes_percent": 12.2,
+      "people": 43219
+    },
+    {
+      "value": 8,
+      "diabetes_percent": 8.0,
+      "people": 90385
+    }
+  ],
+  "bmi_distribution": [
+    {
+      "bmi": 12,
+      "people": 6
+    },
+    {
+      "bmi": 13,
+      "people": 21
+    },
+    {
+      "bmi": 14,
+      "people": 41
+    },
+    {
+      "bmi": 15,
+      "people": 132
+    },
+    {
+      "bmi": 16,
+      "people": 348
+    },
+    {
+      "bmi": 17,
+      "people": 776
+    },
+    {
+      "bmi": 18,
+      "people": 1803
+    },
+    {
+      "bmi": 19,
+      "people": 3968
+    },
+    {
+      "bmi": 20,
+      "people": 6327
+    },
+    {
+      "bmi": 21,
+      "people": 9855
+    },
+    {
+      "bmi": 22,
+      "people": 13643
+    },
+    {
+      "bmi": 23,
+      "people": 15610
+    },
+    {
+      "bmi": 24,
+      "people": 19550
+    },
+    {
+      "bmi": 25,
+      "people": 17146
+    },
+    {
+      "bmi": 26,
+      "people": 20562
+    },
+    {
+      "bmi": 27,
+      "people": 24606
+    },
+    {
+      "bmi": 28,
+      "people": 16545
+    },
+    {
+      "bmi": 29,
+      "people": 14890
+    },
+    {
+      "bmi": 30,
+      "people": 14573
+    },
+    {
+      "bmi": 31,
+      "people": 12275
+    },
+    {
+      "bmi": 32,
+      "people": 10474
+    },
+    {
+      "bmi": 33,
+      "people": 8948
+    },
+    {
+      "bmi": 34,
+      "people": 7181
+    },
+    {
+      "bmi": 35,
+      "people": 5575
+    },
+    {
+      "bmi": 36,
+      "people": 4633
+    },
+    {
+      "bmi": 37,
+      "people": 4147
+    },
+    {
+      "bmi": 38,
+      "people": 3397
+    },
+    {
+      "bmi": 39,
+      "people": 2911
+    },
+    {
+      "bmi": 40,
+      "people": 2258
+    },
+    {
+      "bmi": 41,
+      "people": 1659
+    },
+    {
+      "bmi": 42,
+      "people": 1639
+    },
+    {
+      "bmi": 43,
+      "people": 1500
+    },
+    {
+      "bmi": 44,
+      "people": 1043
+    },
+    {
+      "bmi": 45,
+      "people": 819
+    },
+    {
+      "bmi": 46,
+      "people": 750
+    },
+    {
+      "bmi": 47,
+      "people": 622
+    },
+    {
+      "bmi": 48,
+      "people": 484
+    },
+    {
+      "bmi": 49,
+      "people": 416
+    },
+    {
+      "bmi": 50,
+      "people": 372
+    },
+    {
+      "bmi": 51,
+      "people": 253
+    },
+    {
+      "bmi": 52,
+      "people": 215
+    },
+    {
+      "bmi": 53,
+      "people": 237
+    },
+    {
+      "bmi": 54,
+      "people": 113
+    },
+    {
+      "bmi": 55,
+      "people": 169
+    },
+    {
+      "bmi": 56,
+      "people": 109
+    },
+    {
+      "bmi": 57,
+      "people": 86
+    },
+    {
+      "bmi": 58,
+      "people": 71
+    },
+    {
+      "bmi": 59,
+      "people": 54
+    },
+    {
+      "bmi": 60,
+      "people": 868
+    }
+  ],
+  "correlation_with_bmi": {
+    "Diabetes_binary": 0.217,
+    "HighBP": 0.214,
+    "HighChol": 0.107,
+    "CholCheck": 0.034,
+    "Smoker": 0.014,
+    "Stroke": 0.02,
+    "HeartDiseaseorAttack": 0.053,
+    "PhysActivity": -0.147,
+    "Fruits": -0.088,
+    "Veggies": -0.062,
+    "HvyAlcoholConsump": -0.049,
+    "AnyHealthcare": -0.018,
+    "NoDocbcCost": 0.058,
+    "GenHlth": 0.239,
+    "MentHlth": 0.085,
+    "PhysHlth": 0.121,
+    "DiffWalk": 0.197,
+    "Sex": 0.043,
+    "Age": -0.037,
+    "Education": -0.104,
+    "Income": -0.1
+  },
+  "correlation_with_diabetes": {
+    "HighBP": 0.263,
+    "HighChol": 0.2,
+    "CholCheck": 0.065,
+    "BMI": 0.217,
+    "Smoker": 0.061,
+    "Stroke": 0.106,
+    "HeartDiseaseorAttack": 0.177,
+    "PhysActivity": -0.118,
+    "Fruits": -0.041,
+    "Veggies": -0.057,
+    "HvyAlcoholConsump": -0.057,
+    "AnyHealthcare": 0.016,
+    "NoDocbcCost": 0.031,
+    "GenHlth": 0.294,
+    "MentHlth": 0.069,
+    "PhysHlth": 0.171,
+    "DiffWalk": 0.218,
+    "Sex": 0.031,
+    "Age": 0.177,
+    "Education": -0.124,
+    "Income": -0.164
+  }
+}

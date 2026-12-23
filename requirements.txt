@@ -1,0 +1,14 @@
+# Exact versions, so saved models load the same way on every laptop.
+# Works with Python 3.10, 3.11, 3.12 and 3.13.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.5.2
+matplotlib==3.10.7
+fastapi==0.121.0
+pydantic==2.12.4
+uvicorn==0.38.0
+# Used only by the tests
+pytest==8.4.2
+httpx==0.28.1

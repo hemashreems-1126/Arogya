@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "@fontsource/caprasimo";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/noto-sans-kannada";
+@import "@fontsource-variable/noto-sans-devanagari";
+
+/* Colours, fonts and shadows used on every page */
+@theme {
+  --color-charcoal: #1a1a1a;
+  --color-cream: #f3ecd2;
+  --color-paper: #fffaf0;
+  --color-orange: #f97028;
+  --color-pink: #f489a3;
+  --color-yellow: #f3a20f;
+  --color-teal: #7cc6b8;
+  --color-rust: #c2500f; /* darker orange for charts */
+  --font-display: "Caprasimo", "Noto Sans Kannada Variable", "Noto Sans Devanagari Variable", serif;
+  --font-sans: "Space Grotesk Variable", "Noto Sans Kannada Variable", "Noto Sans Devanagari Variable", sans-serif;
+  --shadow-hard: 5px 5px 0 #1a1a1a;
+  --shadow-small: 3px 3px 0 #1a1a1a;
+}
+
+@layer base {
+  html { background: var(--color-cream); }
+  body { min-width: 320px; color: var(--color-charcoal); font-family: var(--font-sans); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.15; text-wrap: balance; }
+  /* Kannada and Hindi letters are taller and need a bold weight for headings */
+  :lang(kn) :is(h1, h2, h3), :lang(hi) :is(h1, h2, h3) { font-family: var(--font-sans); font-weight: 700; line-height: 1.4; }
+  /* The judges page is always in English */
+  :lang(en) :is(h1, h2, h3) { font-family: var(--font-display); font-weight: 400; line-height: 1.15; }
+  button, select, summary, input[type="range"] { cursor: pointer; }
+  :focus-visible { outline: 4px solid var(--color-rust); outline-offset: 3px; }
+}
+
+@layer components {
+  .card { @apply min-w-0 rounded-2xl border-3 border-charcoal bg-paper p-5 shadow-hard sm:p-6; }
+  .press { @apply rounded-2xl border-3 border-charcoal shadow-small transition-[transform,box-shadow] duration-150; }
+  .press:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #1a1a1a; }
+  .press:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 0 0 0 #1a1a1a; }
+  .press:disabled { opacity: 0.6; cursor: wait; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

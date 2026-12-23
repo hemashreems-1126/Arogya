@@ -1,0 +1,234 @@
+{
+  "selected_k": 4,
+  "comparison": [
+    {
+      "k": 2,
+      "silhouette": 0.28,
+      "stability": 0.77
+    },
+    {
+      "k": 3,
+      "silhouette": 0.284,
+      "stability": 1.0
+    },
+    {
+      "k": 4,
+      "silhouette": 0.306,
+      "stability": 1.0
+    },
+    {
+      "k": 5,
+      "silhouette": 0.306,
+      "stability": 1.0
+    },
+    {
+      "k": 6,
+      "silhouette": 0.313,
+      "stability": 0.93
+    },
+    {
+      "k": 7,
+      "silhouette": 0.353,
+      "stability": 1.0
+    },
+    {
+      "k": 8,
+      "silhouette": 0.383,
+      "stability": 1.0
+    }
+  ],
+  "profiles": [
+    {
+      "cluster": 1,
+      "number": 1,
+      "people": 108936,
+      "share_percent": 42.9,
+      "features": [
+        {
+          "feature": "HighBP",
+          "group_average": 0.0,
+          "overall_average": 0.429,
+          "difference": -0.87
+        },
+        {
+          "feature": "PhysActivity",
+          "group_average": 1.0,
+          "overall_average": 0.757,
+          "difference": 0.57
+        },
+        {
+          "feature": "GenHlth",
+          "group_average": 2.03,
+          "overall_average": 2.511,
+          "difference": -0.45
+        },
+        {
+          "feature": "DiffWalk",
+          "group_average": 0.007,
+          "overall_average": 0.168,
+          "difference": -0.43
+        },
+        {
+          "feature": "HighChol",
+          "group_average": 0.275,
+          "overall_average": 0.424,
+          "difference": -0.3
+        },
+        {
+          "feature": "BMI",
+          "group_average": 26.461,
+          "overall_average": 28.382,
+          "difference": -0.29
+        }
+      ],
+      "diabetes_percent": 4.4,
+      "share_of_diabetes_percent": 13.6,
+      "aged_65_plus_percent": 22.2,
+      "name": "HighBP_low"
+    },
+    {
+      "cluster": 0,
+      "number": 2,
+      "people": 41129,
+      "share_percent": 16.2,
+      "features": [
+        {
+          "feature": "PhysActivity",
+          "group_average": 0.0,
+          "overall_average": 0.757,
+          "difference": -1.77
+        },
+        {
+          "feature": "DiffWalk",
+          "group_average": 0.002,
+          "overall_average": 0.168,
+          "difference": -0.45
+        },
+        {
+          "feature": "BMI",
+          "group_average": 29.146,
+          "overall_average": 28.382,
+          "difference": 0.11
+        },
+        {
+          "feature": "GenHlth",
+          "group_average": 2.631,
+          "overall_average": 2.511,
+          "difference": 0.11
+        },
+        {
+          "feature": "HighBP",
+          "group_average": 0.458,
+          "overall_average": 0.429,
+          "difference": 0.06
+        },
+        {
+          "feature": "HighChol",
+          "group_average": 0.438,
+          "overall_average": 0.424,
+          "difference": 0.02
+        }
+      ],
+      "diabetes_percent": 14.8,
+      "share_of_diabetes_percent": 17.3,
+      "aged_65_plus_percent": 34.2,
+      "name": "PhysActivity_low"
+    },
+    {
+      "cluster": 3,
+      "number": 3,
+      "people": 61786,
+      "share_percent": 24.4,
+      "features": [
+        {
+          "feature": "HighBP",
+          "group_average": 0.99,
+          "overall_average": 0.429,
+          "difference": 1.13
+        },
+        {
+          "feature": "PhysActivity",
+          "group_average": 1.0,
+          "overall_average": 0.757,
+          "difference": 0.57
+        },
+        {
+          "feature": "DiffWalk",
+          "group_average": 0.0,
+          "overall_average": 0.168,
+          "difference": -0.45
+        },
+        {
+          "feature": "HighChol",
+          "group_average": 0.563,
+          "overall_average": 0.424,
+          "difference": 0.28
+        },
+        {
+          "feature": "BMI",
+          "group_average": 29.203,
+          "overall_average": 28.382,
+          "difference": 0.13
+        },
+        {
+          "feature": "GenHlth",
+          "group_average": 2.518,
+          "overall_average": 2.511,
+          "difference": 0.01
+        }
+      ],
+      "diabetes_percent": 18.4,
+      "share_of_diabetes_percent": 32.1,
+      "aged_65_plus_percent": 48.0,
+      "name": "HighBP_high"
+    },
+    {
+      "cluster": 2,
+      "number": 4,
+      "people": 41829,
+      "share_percent": 16.5,
+      "features": [
+        {
+          "feature": "DiffWalk",
+          "group_average": 1.0,
+          "overall_average": 0.168,
+          "difference": 2.22
+        },
+        {
+          "feature": "GenHlth",
+          "group_average": 3.639,
+          "overall_average": 2.511,
+          "difference": 1.06
+        },
+        {
+          "feature": "PhysActivity",
+          "group_average": 0.507,
+          "overall_average": 0.757,
+          "difference": -0.58
+        },
+        {
+          "feature": "HighBP",
+          "group_average": 0.689,
+          "overall_average": 0.429,
+          "difference": 0.53
+        },
+        {
+          "feature": "BMI",
+          "group_average": 31.423,
+          "overall_average": 28.382,
+          "difference": 0.46
+        },
+        {
+          "feature": "HighChol",
+          "group_average": 0.593,
+          "overall_average": 0.424,
+          "difference": 0.34
+        }
+      ],
+      "diabetes_percent": 31.3,
+      "share_of_diabetes_percent": 37.0,
+      "aged_65_plus_percent": 50.7,
+      "name": "DiffWalk_high"
+    }
+  ]
+}
